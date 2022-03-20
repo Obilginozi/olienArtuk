@@ -1,0 +1,46 @@
+# OLIEN ARTUK
+
+Extra virgin olive oil from Bursa, Turkiye. Single estate, cold pressed, lot verified.
+
+**Live site:** [obilginozi.github.io/olienArtuk](https://obilginozi.github.io/olienArtuk/)
+
+## Collections
+
+| Collection | Profile | Pairs with |
+| --- | --- | --- |
+| Red Wine | Medium–robust | Braised meat, winter menus, structured reds |
+| White Wine | Delicate–medium | Seafood, citrus, white wine |
+| Carpaccio | Mid-light | Raw beef, tuna, salmon, vegetables, fruit |
+
+The jewellery line reimagines the olive as quiet-luxury Mediterranean pieces.
+
+## Pages
+
+- `index.html` — Homepage
+- `red-wine-collection.html` — Red Wine Collection
+- `white-wine-collection.html` — White Wine Collection
+- `carpaccio-collection.html` — Carpaccio Collection
+- `olive-jewellery.html` — Jewellery
+- `contact.html` — Contact form
+
+## Tech
+
+Static HTML site. Tailwind CSS (CDN), Google Fonts (Cormorant Garamond + Manrope). Bilingual (EN/TR) with client-side language switching. SEO: Open Graph, Twitter Cards, JSON-LD, sitemap, robots.txt.
+
+No build step. No framework.
+
+## Local preview
+
+```bash
+node serve.mjs
+```
+
+Or any static server:
+
+```bash
+python3 -m http.server 8080
+```
+
+## Languages
+
+English and Turkish. The language toggle in the navigation switches all copy on the current page. Selection is stored in `localStorage`.
