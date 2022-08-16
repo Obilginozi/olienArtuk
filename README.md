@@ -46,3 +46,5 @@ python3 -m http.server 8080
 English and Turkish. The language toggle in the navigation switches all copy on the current page. Selection is stored in `localStorage`.
 
 <!-- Updated: 2022-07-05 11:30:00 -->
+
+<!-- Updated: 2022-08-16 13:30:00 -->
