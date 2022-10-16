@@ -98,3 +98,5 @@ English and Turkish. The language toggle in the navigation switches all copy on 
 <!-- 2022-04-26 13:45:00 -->
 
 <!-- 2022-07-06 12:33:00 -->
+
+<!-- 2022-10-16 16:52:00 -->
