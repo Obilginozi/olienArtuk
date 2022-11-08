@@ -50,3 +50,5 @@ English and Turkish. The language toggle in the navigation switches all copy on 
 <!-- Updated: 2022-08-16 13:30:00 -->
 
 <!-- Updated: 2022-09-27 14:45:00 -->
+
+<!-- Updated: 2022-11-08 10:30:00 -->
