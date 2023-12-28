@@ -138,3 +138,5 @@ English and Turkish. The language toggle in the navigation switches all copy on 
 <!-- 2023-06-27 16:24:00 -->
 
 <!-- 2023-10-22 13:25:00 -->
+
+<!-- 2023-12-28 17:57:00 -->
