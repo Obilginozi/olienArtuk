@@ -230,3 +230,7 @@ English and Turkish. The language toggle in the navigation switches all copy on 
 <!-- 2024-03-14 15:30:00 -->
 
 <!-- 2024-04-12 13:55:00 -->
+
+<!-- 2024-09-22 12:40:00 -->
+
+<!-- 2024-08-12 12:40:00 -->
