@@ -268,3 +268,5 @@ English and Turkish. The language toggle in the navigation switches all copy on 
 <!-- 2025-06-13 12:20:00 -->
 
 <!-- 2025-10-22 13:37:00 -->
+
+<!-- 2025-06-13 14:28:00 -->
