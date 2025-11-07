@@ -304,3 +304,5 @@ English and Turkish. The language toggle in the navigation switches all copy on 
 <!-- 2025-07-15 10:09:00 -->
 
 <!-- 2025-11-22 16:44:00 -->
+
+<!-- 2025-11-07 10:58:00 -->
