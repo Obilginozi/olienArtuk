@@ -98,7 +98,7 @@
       }
     };
   </script>
-  <link rel="stylesheet" href="assets/brand.css?v=20261123b">
+  <link rel="stylesheet" href="assets/brand.css?v=20261201c">
 </head>
 <body class="brand home-page" data-page="home">
   <div class="grain" aria-hidden="true"></div>
@@ -134,9 +134,9 @@
           playsinline
           loop
           preload="metadata"
-          poster="media/red-scroll-poster.jpg"
+          poster="media/home-hero-poster.jpg"
         >
-          <source src="media/red-collection.mp4" type="video/mp4">
+          <source src="media/home-hero.mp4" type="video/mp4">
         </video>
         <div class="home-hero-veil"></div>
       </div>
@@ -156,8 +156,15 @@
 
     <section id="collections" class="home-chapters">
       <header class="home-chapter-intro wrap">
-        <p class="kicker reveal" data-i18n="collectionsKicker">The collections</p>
-        <h2 class="section-title reveal reveal-delay-1" data-i18n="collectionsTitle">Three bottles. Three tables.</h2>
+        <div class="home-chapter-intro-copy">
+          <p class="kicker reveal" data-i18n="collectionsKicker">The collections</p>
+          <h2 class="section-title reveal reveal-delay-1" data-i18n="collectionsTitle">Three bottles. Three tables.</h2>
+        </div>
+        <div class="home-chapter-intro-bottles reveal reveal-delay-2" aria-hidden="true">
+          <img src="media/home-bottle-red.png" alt="" width="240" height="900" decoding="async">
+          <img src="media/home-bottle-white.png" alt="" width="241" height="900" decoding="async">
+          <img src="media/home-bottle-carpaccio.png" alt="" width="661" height="900" decoding="async">
+        </div>
       </header>
 
       <a class="home-chapter is-red reveal" href="red-wine-collection.html">
@@ -429,6 +436,6 @@
     </video>
   </div>
 
-  <script src="assets/brand.js"></script>
+  <script src="assets/brand.js?v=20261201a"></script>
 </body>
 </html>

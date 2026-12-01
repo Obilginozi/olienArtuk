@@ -1077,7 +1077,7 @@
           dx = 0;
           dy = (ch - dh) / 2;
         }
-        ctx.fillStyle = '#0e1114';
+        ctx.fillStyle = document.body.classList.contains('is-carpaccio') ? '#f3f0e8' : '#0e1114';
         ctx.fillRect(0, 0, cw, ch);
         ctx.drawImage(img, dx, dy, dw, dh);
       } else {

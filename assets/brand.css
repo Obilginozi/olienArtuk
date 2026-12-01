@@ -929,10 +929,14 @@ body.product-page.has-scroll-rail.is-carpaccio {
   object-fit: unset;
 }
 
+body.is-carpaccio .scroll-rail {
+  background: #f3f0e8;
+}
+
 body.is-carpaccio .scroll-rail .scroll-rail-still {
   object-fit: contain;
   object-position: center 42%;
-  background: #f5f5f5;
+  background: #f3f0e8;
 }
 
 .product-stage {
@@ -2331,11 +2335,38 @@ body.home-page .lede {
 }
 
 .home-chapter-intro {
+  display: grid;
+  gap: 28px;
+  align-items: end;
   padding: 96px 0 48px;
+}
+
+.home-chapter-intro-copy {
+  max-width: 22rem;
 }
 
 .home-chapter-intro .section-title {
   max-width: 12ch;
+}
+
+.home-chapter-intro-bottles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: end;
+  gap: clamp(8px, 1.6vw, 22px);
+  width: min(100%, 34rem);
+  margin-left: auto;
+  min-height: 0;
+}
+
+.home-chapter-intro-bottles img {
+  width: 100%;
+  height: auto;
+  max-height: clamp(140px, 22vw, 220px);
+  object-fit: contain;
+  object-position: bottom center;
+  display: block;
+  filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.35));
 }
 
 .home-chapter {
@@ -2808,6 +2839,21 @@ body.home-page .home-footer a:hover {
 }
 
 @media (min-width: 900px) {
+  .home-chapter-intro {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 40px;
+    align-items: end;
+  }
+
+  .home-chapter-intro-bottles {
+    width: 100%;
+    max-width: none;
+  }
+
+  .home-chapter-intro-bottles img {
+    max-height: clamp(180px, 24vw, 260px);
+  }
+
   .home-voices-grid {
     grid-template-columns: 1.15fr 0.85fr;
     gap: 72px;
@@ -2857,6 +2903,16 @@ body.home-page .home-footer a:hover {
 
   .home-chapter-intro {
     padding: 72px 0 36px;
+    gap: 22px;
+  }
+
+  .home-chapter-intro-bottles {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .home-chapter-intro-bottles img {
+    max-height: 150px;
   }
 
   .home-voices,
