@@ -308,3 +308,5 @@ English and Turkish. The language toggle in the navigation switches all copy on 
 <!-- 2025-11-07 10:58:00 -->
 
 <!-- 2025-01-05 15:16:00 -->
+
+<!-- Code quality improvements -->
